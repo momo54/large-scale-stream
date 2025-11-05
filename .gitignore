@@ -1,0 +1,17 @@
+# Virtualenvs
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# macOS
+.DS_Store
+
+# Logs
+.log
+
+# Editor files
+.vscode/
+*.swp
